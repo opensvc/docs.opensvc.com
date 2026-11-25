@@ -61,7 +61,7 @@ The default administrator account is root@localhost.localdomain with the opensvc
 
 You can now:
 
-* register the agent on this collector, using instructions at https://docs.opensvc.com/agent.install.html.
+* register the agent on this collector, using instructions at https://docs.opensvc.com/latest/agent.install.html.
 * changes default passwords.
 * add new users, remove the default admin user
 * import compliance designs
